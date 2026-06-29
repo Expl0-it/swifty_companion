@@ -1,0 +1,7 @@
+TEAM_ID=
+
+PRODUCT_NAME=swifty_companion
+PRODUCT_BUNDLE_IDENTIFIER=com.warsaw42.swifty_companion.swifty_companion$(TEAM_ID)
+
+CURRENT_PROJECT_VERSION=1
+MARKETING_VERSION=1.0
